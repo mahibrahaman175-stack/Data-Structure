@@ -40,7 +40,10 @@ class Queue{
             return;
         }else{
             head=head->next;
+            
         }
+
+        cout<<temp->data<<" is deleted"<<endl;
 
         delete temp;
     }
