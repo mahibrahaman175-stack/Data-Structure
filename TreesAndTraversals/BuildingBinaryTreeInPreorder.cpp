@@ -25,8 +25,8 @@ Node* buildTree(vector<int> preorder){
     }
 
     Node* root= new Node(preorder[index]);
-    root->right=buildTree(preorder);
     root->left=buildTree(preorder);
+    root->right=buildTree(preorder);
     return root;
 }
 

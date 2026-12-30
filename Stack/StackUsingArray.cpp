@@ -51,7 +51,7 @@ int main(){
     s.push(59);
     
     while(!s.empty()){
-        cout<<s.peek()<<" ";
+        cout<<s.peek()<<" "; // returns the top element
         s.pop();
     }
 
